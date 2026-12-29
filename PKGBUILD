@@ -3,12 +3,12 @@
 pkgname=bwphone-bin
 _pkgname=bwphone
 pkgver=0.1.4
-pkgrel=1
+pkgrel=2
 pkgdesc="Unlock the Bitwarden browser extension with your phone's fingerprint (prebuilt binary)"
 arch=('x86_64')
 url="https://github.com/rafiibrahim8/bwphone"
 license=('MIT')
-depends=('gcc-libs' 'glibc' 'org.freedesktop.secrets' 'systemd')
+depends=('libgcc' 'glibc' 'org.freedesktop.secrets' 'systemd')
 optdepends=('bitwarden-cli: enrolling an account (bwphone enroll)')
 provides=("${_pkgname}")
 conflicts=("${_pkgname}")
